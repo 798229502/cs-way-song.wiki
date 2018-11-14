@@ -1,1 +1,1 @@
-Welcome to the - wiki!
+记录平时的所学所得
